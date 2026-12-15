@@ -1,4 +1,4 @@
-#Naglis Bumbulis (20869300)
+#Naglis Bumbulis (GitHub: nbCode-CS)
 from django.urls import path
 from . import views
 

@@ -4,3 +4,12 @@ __pycache__/
 .DS_Store
 **/.DS_Store
 .vscode/
+
+# Local database (load demo data from fixtures/demo_data.json instead)
+db.sqlite3
+*.sqlite3
+
+# Virtual environments
+venv/
+.venv/
+env/
