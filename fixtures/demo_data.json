@@ -1,0 +1,781 @@
+[
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$rGuW1Ys8kjS0zX0GR780qa$qsPGfI9KcgZ3ockWfC3nwOnR8MHqtqozWM2wIMNFIdE=",
+    "last_login": "2026-04-29T20:43:39.269Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@admin.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-04-26T20:31:30.684Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$6BiRAvygpeBeuHVNKWZeNl$t2ZUyu+H3ILiYw928RbjBI7AHgskRPEYbfIdeRHYJbc=",
+    "last_login": "2026-04-29T20:53:22.003Z",
+    "is_superuser": false,
+    "username": "olivia.carter",
+    "first_name": "Olivia",
+    "last_name": "Carter",
+    "email": "olivia@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:44.724Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 5,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$gPI4Zo5LsV7aaloeFjxkCP$Mml6SEfPS9Mz2LhIsfU6c2AtjWc5sQ6wAydO3DgCGYQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "james.bennett",
+    "first_name": "James",
+    "last_name": "Bennett",
+    "email": "james@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:44.940Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 6,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$3oBbdiJv1NI2iyjiwRyduM$pdQXAIC2lOFGINN8kHYNx7t9kbAnlRTy9P+h115e1Jg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "emma.richardson",
+    "first_name": "Emma",
+    "last_name": "Richardson",
+    "email": "emma@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:45.154Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 7,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$Tf93eWqK0rOg6m0InUiXfX$+bsV2aIXSn+bt05EW4WPucz4Baj8r11aAlDPgCp2JBc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "benjamin.hayes",
+    "first_name": "Benjamin",
+    "last_name": "Hayes",
+    "email": "benjamin@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:45.369Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 8,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$QcwoGbMGdvrheUOGYFEufC$2E+5ch81JEn8DVHsHOwD7xxN3k5crniv+pYIJc+HD1Y=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "sophia.mitchell",
+    "first_name": "Sophia",
+    "last_name": "Mitchell",
+    "email": "sophia@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:45.578Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 9,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$QBwpVDmB3NtjNSv4CEf6iZ$Ncoo0SLDxZ5s9j1Gmld6xwCNuukcdL82d9sOlLgqQbQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "alexander.perry",
+    "first_name": "Alexander",
+    "last_name": "Perry",
+    "email": "alexander@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:45.788Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 10,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$YRiHv4EvIp04rAhM2F6FjU$S+KJonLL10X8lw7vDHLYjjmP1VsyVQbN+V5IV9JDBf8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "evelyn.hughes",
+    "first_name": "Evelyn",
+    "last_name": "Hughes",
+    "email": "evelyn@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:45.997Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 11,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$G47tKtN82aQul0VuZzQOCL$xvlUwHbkg0l/iKuElpAH5LSWOWlheW6VKUg1cAG4mU8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "owen.barnes",
+    "first_name": "Owen",
+    "last_name": "Barnes",
+    "email": "owen@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:46.208Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 12,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$ALiRS6jQ3jDDpMb5H9tsrQ$e9CKjPUAsmhKLV0HxNdpzsIp0Grue6N6+q98jcOHEKg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "chloe.hall",
+    "first_name": "Chloe",
+    "last_name": "Hall",
+    "email": "chloe@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:46.420Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 13,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$0FCoNKwcQB5ObOWZeg7QiK$EAtdrmQYizya+4kqQSgDv80FVlp3mgbZS8SwswWm+i4=",
+    "last_login": "2026-04-29T20:32:36.195Z",
+    "is_superuser": false,
+    "username": "naglis",
+    "first_name": "Naglis",
+    "last_name": "Bumbulis",
+    "email": "naglis@sky.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-29T20:29:46.633Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 1,
+  "fields": {
+    "department": "xTV_Web",
+    "team_leader": "Olivia Carter",
+    "department_head": "Sebastian Holt",
+    "team_name": "Code Warriors",
+    "project_name": "Client Lightning Xtv",
+    "github_repo": "https://github.com/sky-engineering/code-warriors",
+    "focus_areas": "Infrastructure scalability, CI/CD integration, platform resilience",
+    "skills": "AWS/GCP, Terraform, Kubernetes, CI/CD, Docker, Python, Bash",
+    "upstream_dependencies": "The Debuggers",
+    "downstream_dependencies": "",
+    "slack_channels": "fake.ly/X9TQ74M",
+    "team_wiki": "tiny.cc/x9b4t"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 2,
+  "fields": {
+    "department": "xTV_Web",
+    "team_leader": "James Bennett",
+    "department_head": "Sebastian Holt",
+    "team_name": "The Debuggers",
+    "project_name": "Client Lightning Xtv",
+    "github_repo": "https://github.com/sky-engineering/the-debuggers",
+    "focus_areas": "Advanced debugging tools, automated error detection, root cause analysis",
+    "skills": "Debugging tools (GDB, LLDB), Stack traces, Log analysis, Python, Java",
+    "upstream_dependencies": "Bit Masters",
+    "downstream_dependencies": "",
+    "slack_channels": "shorter.io/MTX97Q4",
+    "team_wiki": "bit.ly/3FgTzX"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 3,
+  "fields": {
+    "department": "xTV_Web",
+    "team_leader": "Emma Richardson",
+    "department_head": "Sebastian Holt",
+    "team_name": "Bit Masters",
+    "project_name": "Client Lightning Xtv",
+    "github_repo": "https://github.com/sky-engineering/bit-masters",
+    "focus_areas": "Security compliance, encryption techniques, data integrity",
+    "skills": "Cryptography, Penetration Testing, Security Compliance (ISO 27001)",
+    "upstream_dependencies": "API Avengers",
+    "downstream_dependencies": "",
+    "slack_channels": "tinyjump.me/7T9QX4M",
+    "team_wiki": "t.ly/8YpQm"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 4,
+  "fields": {
+    "department": "xTV_Web",
+    "team_leader": "Benjamin Hayes",
+    "department_head": "Sebastian Holt",
+    "team_name": "Agile Avengers",
+    "project_name": "Client Lightning Xtv",
+    "github_repo": "https://github.com/sky-engineering/agile-avengers",
+    "focus_areas": "Agile transformation, workflow optimization, lean process improvement",
+    "skills": "Agile frameworks (Scrum, SAFe, Kanban), Jira, Miro, Confluence",
+    "upstream_dependencies": "The Sprint Kings",
+    "downstream_dependencies": "",
+    "slack_channels": "noway.cc/QX7MT94",
+    "team_wiki": "goo.gl/R2X7Pd"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 5,
+  "fields": {
+    "department": "xTV_Web",
+    "team_leader": "Sophia Mitchell",
+    "department_head": "Sebastian Holt",
+    "team_name": "Syntax Squad",
+    "project_name": "Client Lightning Xtv",
+    "github_repo": "https://github.com/sky-engineering/syntax-squad",
+    "focus_areas": "Automated deployment pipelines, release management, rollback strategies",
+    "skills": "CI/CD, GitHub Actions, Jenkins, YAML, Kubernetes, Helm Charts",
+    "upstream_dependencies": "The Feature Crafters",
+    "downstream_dependencies": "",
+    "slack_channels": "notreal.co/TQX79M4",
+    "team_wiki": "tinyurl.com/y7n3lxp2"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 6,
+  "fields": {
+    "department": "Native TVs",
+    "team_leader": "Alexander Perry",
+    "department_head": "Mason Briggs",
+    "team_name": "Data Wranglers",
+    "project_name": "Client Roku TV",
+    "github_repo": "https://github.com/sky-engineering/data-wranglers",
+    "focus_areas": "Big data engineering, real-time data streaming, database optimization",
+    "skills": "SQL, NoSQL, Big Data (Hadoop, Spark, Kafka), Python, ETL",
+    "upstream_dependencies": "The Bit Manipulators",
+    "downstream_dependencies": "",
+    "slack_channels": "quickpath.io/QXMT749",
+    "team_wiki": "short.io/7LpX4YQ"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 7,
+  "fields": {
+    "department": "Native TVs",
+    "team_leader": "Evelyn Hughes",
+    "department_head": "Mason Briggs",
+    "team_name": "The Sprint Kings",
+    "project_name": "Client Roku TV",
+    "github_repo": "https://github.com/sky-engineering/the-sprint-kings",
+    "focus_areas": "Agile backlog management, sprint retrospectives, delivery forecasting",
+    "skills": "Agile methodologies, Jira, Velocity Metrics, Sprint Planning",
+    "upstream_dependencies": "The Agile Alchemists",
+    "downstream_dependencies": "",
+    "slack_channels": "short-it.co/TX7QM94",
+    "team_wiki": "tiny.cc/QpM74X"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 8,
+  "fields": {
+    "department": "Native TVs",
+    "team_leader": "Daniel Scott",
+    "department_head": "Mason Briggs",
+    "team_name": "Exception Catchers",
+    "project_name": "Client Roku TV",
+    "github_repo": "https://github.com/sky-engineering/exception-catchers",
+    "focus_areas": "Fault tolerance, system resilience, disaster recovery planning",
+    "skills": "Fault Tolerance, Failover Strategies, Incident Response, SRE",
+    "upstream_dependencies": "The Debuggers",
+    "downstream_dependencies": "",
+    "slack_channels": "noway.link/X9TQ74M",
+    "team_wiki": "bit.ly/X7pL4TQ"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 9,
+  "fields": {
+    "department": "Mobile",
+    "team_leader": "Owen Barnes",
+    "department_head": "Violet Ramsey",
+    "team_name": "Cache Me Outside",
+    "project_name": "Client Mobile",
+    "github_repo": "https://github.com/sky-engineering/cache-me-outside",
+    "focus_areas": "Caching strategies, distributed cache systems, database query optimization",
+    "skills": "Redis, Memcached, CDN Caching, Cache Invalidation Strategies",
+    "upstream_dependencies": "The UX Wizards",
+    "downstream_dependencies": "",
+    "slack_channels": "shrinkfast.io/QXMT749",
+    "team_wiki": "bit.ly/74QMXT9"
+  }
+},
+{
+  "model": "teams.team",
+  "pk": 10,
+  "fields": {
+    "department": "Mobile",
+    "team_leader": "Chloe Hall",
+    "department_head": "Violet Ramsey",
+    "team_name": "The Scrum Lords",
+    "project_name": "Client Mobile",
+    "github_repo": "https://github.com/sky-engineering/the-scrum-lords",
+    "focus_areas": "Agile training, sprint planning automation, process governance",
+    "skills": "Scrum Mastery, Agile Coaching, Jira, Retrospective Analysis",
+    "upstream_dependencies": "The Sprint Kings, Agile Avengers",
+    "downstream_dependencies": "",
+    "slack_channels": "cliktrack.cc/X7MTQ94",
+    "team_wiki": "t.ly/QX7M94T"
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 12,
+  "fields": {
+    "title": "Code Warriors Daily Standup",
+    "date": "2026-04-30",
+    "time": "09:00:00",
+    "platform": "teams",
+    "message": "Daily standup for Code Warriors team",
+    "created_by": 4
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 13,
+  "fields": {
+    "title": "Sprint Planning - The Debuggers",
+    "date": "2026-05-01",
+    "time": "10:00:00",
+    "platform": "zoom",
+    "message": "Sprint planning session for upcoming two week sprint",
+    "created_by": 5
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 14,
+  "fields": {
+    "title": "Security Review - Bit Masters",
+    "date": "2026-05-02",
+    "time": "14:00:00",
+    "platform": "teams",
+    "message": "Quarterly security compliance review",
+    "created_by": 6
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 15,
+  "fields": {
+    "title": "Agile Retrospective",
+    "date": "2026-05-03",
+    "time": "11:00:00",
+    "platform": "zoom",
+    "message": "Sprint retrospective and lessons learned discussion",
+    "created_by": 7
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 16,
+  "fields": {
+    "title": "CI/CD Pipeline Review",
+    "date": "2026-05-04",
+    "time": "15:00:00",
+    "platform": "in_person",
+    "message": "Review of deployment pipeline performance",
+    "created_by": 8
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 17,
+  "fields": {
+    "title": "Data Engineering Sync",
+    "date": "2026-05-06",
+    "time": "09:30:00",
+    "platform": "teams",
+    "message": "Weekly sync for data engineering teams",
+    "created_by": 9
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 18,
+  "fields": {
+    "title": "Sprint Review - Sprint Kings",
+    "date": "2026-05-07",
+    "time": "13:00:00",
+    "platform": "zoom",
+    "message": "End of sprint review and demo",
+    "created_by": 10
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 19,
+  "fields": {
+    "title": "Incident Response Debrief",
+    "date": "2026-05-09",
+    "time": "10:00:00",
+    "platform": "teams",
+    "message": "Post-incident review and action items",
+    "created_by": 11
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 20,
+  "fields": {
+    "title": "Agile Coaching Session",
+    "date": "2026-05-11",
+    "time": "14:00:00",
+    "platform": "zoom",
+    "message": "Monthly agile coaching and process improvement",
+    "created_by": 12
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 21,
+  "fields": {
+    "title": "All Hands Meeting",
+    "date": "2026-05-13",
+    "time": "16:00:00",
+    "platform": "teams",
+    "message": "Monthly all hands meeting for all engineering teams",
+    "created_by": 13
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 22,
+  "fields": {
+    "title": "Architecture Review Board",
+    "date": "2026-05-14",
+    "time": "11:00:00",
+    "platform": "in_person",
+    "message": "Quarterly architecture review for all departments",
+    "created_by": 13
+  }
+},
+{
+  "model": "schedule.meeting",
+  "pk": 23,
+  "fields": {
+    "title": "Mobile Team Weekly",
+    "date": "2026-05-02",
+    "time": "09:00:00",
+    "platform": "teams",
+    "message": "Weekly sync for mobile development teams",
+    "created_by": 13
+  }
+},
+{
+  "model": "organization.department",
+  "pk": 1,
+  "fields": {
+    "name": "xTV_Web",
+    "leader": "Sebastian Holt",
+    "specialisation": "Web-based TV streaming platform development and maintenance"
+  }
+},
+{
+  "model": "organization.department",
+  "pk": 2,
+  "fields": {
+    "name": "Native TVs",
+    "leader": "Mason Briggs",
+    "specialisation": "Native TV application development for Roku and Apple TV"
+  }
+},
+{
+  "model": "organization.department",
+  "pk": 3,
+  "fields": {
+    "name": "Mobile",
+    "leader": "Violet Ramsey",
+    "specialisation": "Mobile application development and maintenance"
+  }
+},
+{
+  "model": "organization.department",
+  "pk": 4,
+  "fields": {
+    "name": "Reliability_Tool",
+    "leader": "Lucy Vaughn",
+    "specialisation": "Reliability tooling, SRE and quality assurance"
+  }
+},
+{
+  "model": "organization.department",
+  "pk": 5,
+  "fields": {
+    "name": "Arch",
+    "leader": "Theodore Knox",
+    "specialisation": "Architecture, API design and microservices"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 1,
+  "fields": {
+    "team_name": "Code Warriors",
+    "depends_on": "The Debuggers"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 2,
+  "fields": {
+    "team_name": "The Debuggers",
+    "depends_on": "Bit Masters"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 3,
+  "fields": {
+    "team_name": "Bit Masters",
+    "depends_on": "API Avengers"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 4,
+  "fields": {
+    "team_name": "Agile Avengers",
+    "depends_on": "The Sprint Kings"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 5,
+  "fields": {
+    "team_name": "Syntax Squad",
+    "depends_on": "The Feature Crafters"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 6,
+  "fields": {
+    "team_name": "Data Wranglers",
+    "depends_on": "The Bit Manipulators"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 7,
+  "fields": {
+    "team_name": "The Sprint Kings",
+    "depends_on": "The Agile Alchemists"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 8,
+  "fields": {
+    "team_name": "Cache Me Outside",
+    "depends_on": "The UX Wizards"
+  }
+},
+{
+  "model": "organization.dependency",
+  "pk": 9,
+  "fields": {
+    "team_name": "The Scrum Lords",
+    "depends_on": "The Sprint Kings"
+  }
+},
+{
+  "model": "organization.teamtype",
+  "pk": 1,
+  "fields": {
+    "name": "Agile"
+  }
+},
+{
+  "model": "organization.teamtype",
+  "pk": 2,
+  "fields": {
+    "name": "DevOps"
+  }
+},
+{
+  "model": "organization.teamtype",
+  "pk": 3,
+  "fields": {
+    "name": "Security"
+  }
+},
+{
+  "model": "organization.teamtype",
+  "pk": 4,
+  "fields": {
+    "name": "Frontend"
+  }
+},
+{
+  "model": "organization.teamtype",
+  "pk": 5,
+  "fields": {
+    "name": "Backend"
+  }
+},
+{
+  "model": "organization.teamtype",
+  "pk": 6,
+  "fields": {
+    "name": "Data"
+  }
+},
+{
+  "model": "organization.teamtype",
+  "pk": 7,
+  "fields": {
+    "name": "QA"
+  }
+},
+{
+  "model": "messaging.message",
+  "pk": 6,
+  "fields": {
+    "sender": 4,
+    "recipient": 5,
+    "subject": "Re: Code Warriors Deployment",
+    "body": "Hi James, can you review the latest deployment pipeline changes?",
+    "timestamp": "2026-04-29T20:29:46.867Z",
+    "is_read": false,
+    "status": "sent"
+  }
+},
+{
+  "model": "messaging.message",
+  "pk": 7,
+  "fields": {
+    "sender": 5,
+    "recipient": 4,
+    "subject": "Debug Report - Issue #247",
+    "body": "Hi Olivia, attached is the debug report for the recent production issue.",
+    "timestamp": "2026-04-29T20:29:46.868Z",
+    "is_read": true,
+    "status": "inbox"
+  }
+},
+{
+  "model": "messaging.message",
+  "pk": 8,
+  "fields": {
+    "sender": 6,
+    "recipient": 13,
+    "subject": "Security Audit Results",
+    "body": "Please find attached the results of the quarterly security audit.",
+    "timestamp": "2026-04-29T20:29:46.868Z",
+    "is_read": true,
+    "status": "inbox"
+  }
+},
+{
+  "model": "messaging.message",
+  "pk": 9,
+  "fields": {
+    "sender": 13,
+    "recipient": 7,
+    "subject": "Schedule for Sprint Planning",
+    "body": "Hi Benjamin, I have scheduled a sprint planning meeting for next Tuesday at 10am.",
+    "timestamp": "2026-04-29T20:29:46.869Z",
+    "is_read": false,
+    "status": "sent"
+  }
+},
+{
+  "model": "messaging.message",
+  "pk": 10,
+  "fields": {
+    "sender": 8,
+    "recipient": 13,
+    "subject": "CI/CD Pipeline Update",
+    "body": "The new deployment pipeline is ready for review. Please check the schedule.",
+    "timestamp": "2026-04-29T20:29:46.869Z",
+    "is_read": true,
+    "status": "inbox"
+  }
+},
+{
+  "model": "messaging.message",
+  "pk": 11,
+  "fields": {
+    "sender": 13,
+    "recipient": 9,
+    "subject": "Data Sync Meeting",
+    "body": "Hi Alexander, I have booked a data engineering sync for next week.",
+    "timestamp": "2026-04-29T20:29:46.870Z",
+    "is_read": false,
+    "status": "sent"
+  }
+},
+{
+  "model": "messaging.message",
+  "pk": 12,
+  "fields": {
+    "sender": 10,
+    "recipient": 13,
+    "subject": "Sprint Review Agenda",
+    "body": "Please find the agenda for the upcoming sprint review attached.",
+    "timestamp": "2026-04-29T20:29:46.870Z",
+    "is_read": true,
+    "status": "inbox"
+  }
+}
+]

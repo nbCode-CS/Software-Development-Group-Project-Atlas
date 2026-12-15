@@ -1,4 +1,4 @@
-#Naglis Bumbulis (20869300)
+#Naglis Bumbulis (GitHub: nbCode-CS)
 from django.db import models
 from django.contrib.auth.models import User
 
