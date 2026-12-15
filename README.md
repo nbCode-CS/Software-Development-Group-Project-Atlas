@@ -24,13 +24,15 @@ The teams, organisation, messaging and reports apps were built by my teammates.
 - Bootstrap 5 (loaded from a CDN)
 - ReportLab (PDF reports) and openpyxl (Excel reports)
 
-## Screenshots
+## Demo video
 
-<!-- Add images to docs/screenshots/ and update the paths below. -->
+[Watch the demo video](https://drive.google.com/file/d/1ot_X7i9QYV5XLHU0JDdrhWbsuUvxSeZy/view?usp=drive_link). It walks through all the portal's features.
 
+<!-- Screenshots to add later: save images in docs/screenshots/ and uncomment.
 | Login | Schedule | Create meeting |
 | --- | --- | --- |
 | ![Login page](docs/screenshots/login.png) | ![Schedule page](docs/screenshots/schedule.png) | ![Create meeting form](docs/screenshots/create-meeting.png) |
+-->
 
 ## Getting started
 
